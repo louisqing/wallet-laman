@@ -1,0 +1,1057 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <title>需求说明</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <link href="resources/css/axure_rp_page.css" type="text/css" rel="stylesheet"/>
+    <link href="data/styles.css" type="text/css" rel="stylesheet"/>
+    <link href="files/需求说明_1/styles.css" type="text/css" rel="stylesheet"/>
+    <script src="resources/scripts/jquery-3.2.1.min.js"></script>
+    <script src="resources/scripts/axure/axQuery.js"></script>
+    <script src="resources/scripts/axure/globals.js"></script>
+    <script src="resources/scripts/axutils.js"></script>
+    <script src="resources/scripts/axure/annotation.js"></script>
+    <script src="resources/scripts/axure/axQuery.std.js"></script>
+    <script src="resources/scripts/axure/doc.js"></script>
+    <script src="resources/scripts/messagecenter.js"></script>
+    <script src="resources/scripts/axure/events.js"></script>
+    <script src="resources/scripts/axure/recording.js"></script>
+    <script src="resources/scripts/axure/action.js"></script>
+    <script src="resources/scripts/axure/expr.js"></script>
+    <script src="resources/scripts/axure/geometry.js"></script>
+    <script src="resources/scripts/axure/flyout.js"></script>
+    <script src="resources/scripts/axure/model.js"></script>
+    <script src="resources/scripts/axure/repeater.js"></script>
+    <script src="resources/scripts/axure/sto.js"></script>
+    <script src="resources/scripts/axure/utils.temp.js"></script>
+    <script src="resources/scripts/axure/variables.js"></script>
+    <script src="resources/scripts/axure/drag.js"></script>
+    <script src="resources/scripts/axure/move.js"></script>
+    <script src="resources/scripts/axure/visibility.js"></script>
+    <script src="resources/scripts/axure/style.js"></script>
+    <script src="resources/scripts/axure/adaptive.js"></script>
+    <script src="resources/scripts/axure/tree.js"></script>
+    <script src="resources/scripts/axure/init.temp.js"></script>
+    <script src="resources/scripts/axure/legacy.js"></script>
+    <script src="resources/scripts/axure/viewer.js"></script>
+    <script src="resources/scripts/axure/math.js"></script>
+    <script src="resources/scripts/axure/jquery.nicescroll.min.js"></script>
+    <script src="data/document.js"></script>
+    <script src="files/需求说明_1/data.js"></script>
+    <script type="text/javascript">
+      $axure.utils.getTransparentGifPath = function() { return 'resources/images/transparent.gif'; };
+      $axure.utils.getOtherPath = function() { return 'resources/Other.html'; };
+      $axure.utils.getReloadPath = function() { return 'resources/reload.html'; };
+    </script>
+  </head>
+  <body>
+    <div id="base" class="">
+
+      <!-- Unnamed (矩形) -->
+      <div id="u138" class="ax_default box_1">
+        <div id="u138_div" class=""></div>
+        <div id="u138_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u139" class="ax_default _三级标题">
+        <div id="u139_div" class=""></div>
+        <div id="u139_text" class="text ">
+          <p><span>背景及目标</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u140" class="ax_default _文本段落">
+        <div id="u140_div" class=""></div>
+        <div id="u140_text" class="text ">
+          <p><span style="font-family:'PingFangSC-Medium', 'PingFang SC Medium', 'PingFang SC', sans-serif;font-weight:500;">背景</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;font-weight:400;">：当前App支持账户注册，但未提供账户注销功能，用户无法自主终止账户及删除相关个人数据，账户生命周期不完整，也不满足应用商店的账户删除要求。</span></p><p><span style="font-family:'PingFangSC-Medium', 'PingFang SC Medium', 'PingFang SC', sans-serif;font-weight:500;">目标</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;font-weight:400;">：增加账户注销能力，在确保账户余额已清零、交易已完成的前提下，支持用户安全注销账户，并设置</span><span style="font-family:'ArialMT', 'Arial', sans-serif;font-weight:400;">7</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;font-weight:400;">天注销冷静期。</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u141" class="ax_default _三级标题">
+        <div id="u141_div" class=""></div>
+        <div id="u141_text" class="text ">
+          <p><span>注销定义</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u142" class="ax_default _文本段落">
+        <div id="u142_div" class=""></div>
+        <div id="u142_text" class="text ">
+          <p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">用户提交注销申请后，账户进入</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">7</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">天冷静期。冷静期内账户暂停使用，用户可通过身份验证撤销注销申请。</span></p><p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">冷静期结束后，账户正式注销并永久失效，用户不可自主恢复。</span></p><p><span style="font-family:'ArialMT', 'Arial', sans-serif;"><br></span></p><p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">账户正式注销后的相关处理：</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (表格) -->
+      <div id="u143" class="ax_default">
+
+        <!-- Unnamed (单元格) -->
+        <div id="u144" class="ax_default">
+          <img id="u144_img" class="img " src="images/需求说明_1/u144.png"/>
+          <div id="u144_text" class="text ">
+            <p><span>模块</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u145" class="ax_default">
+          <img id="u145_img" class="img " src="images/需求说明_1/u145.png"/>
+          <div id="u145_text" class="text ">
+            <p><span>关联数据</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u146" class="ax_default">
+          <img id="u146_img" class="img " src="images/需求说明_1/u146.png"/>
+          <div id="u146_text" class="text ">
+            <p><span>注销前是否校验</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u147" class="ax_default">
+          <img id="u147_img" class="img " src="images/需求说明_1/u147.png"/>
+          <div id="u147_text" class="text ">
+            <p><span>注销后处理</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u148" class="ax_default">
+          <img id="u148_img" class="img " src="images/需求说明_1/u148.png"/>
+          <div id="u148_text" class="text ">
+            <p><span>注意点</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u149" class="ax_default">
+          <img id="u149_img" class="img " src="images/需求说明_1/u149.png"/>
+          <div id="u149_text" class="text ">
+            <p><span>钱包资产</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u150" class="ax_default">
+          <img id="u150_img" class="img " src="images/需求说明_1/u150.png"/>
+          <div id="u150_text" class="text ">
+            <p><span>总资产、各币种余额</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u151" class="ax_default">
+          <img id="u151_img" class="img " src="images/需求说明_1/u151.png"/>
+          <div id="u151_text" class="text ">
+            <p><span>是</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u152" class="ax_default">
+          <img id="u152_img" class="img " src="images/需求说明_1/u152.png"/>
+          <div id="u152_text" class="text ">
+            <p><span>余额清零</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u153" class="ax_default">
+          <img id="u153_img" class="img " src="images/需求说明_1/u153.png"/>
+          <div id="u153_text" class="text ">
+            <p><span>所有币种资产按平台实时汇率折算后的总资产价值大于5U时禁止注销</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u154" class="ax_default">
+          <img id="u154_img" class="img " src="images/需求说明_1/u154.png"/>
+          <div id="u154_text" class="text ">
+            <p><span>提现</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u155" class="ax_default">
+          <img id="u155_img" class="img " src="images/需求说明_1/u155.png"/>
+          <div id="u155_text" class="text ">
+            <p><span>提现中订单、历史提现记录</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u156" class="ax_default">
+          <img id="u156_img" class="img " src="images/需求说明_1/u156.png"/>
+          <div id="u156_text" class="text ">
+            <p><span>是</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u157" class="ax_default">
+          <img id="u157_img" class="img " src="images/需求说明_1/u157.png"/>
+          <div id="u157_text" class="text ">
+            <p><span>历史记录保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u158" class="ax_default">
+          <img id="u158_img" class="img " src="images/需求说明_1/u158.png"/>
+          <div id="u158_text" class="text ">
+            <p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">审核中</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">/</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">链上处理中均不能注销</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u159" class="ax_default">
+          <img id="u159_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u159_text" class="text ">
+            <p><span>充值</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u160" class="ax_default">
+          <img id="u160_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u160_text" class="text ">
+            <p><span>充值订单、充值记录</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u161" class="ax_default">
+          <img id="u161_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u161_text" class="text ">
+            <p><span>是</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u162" class="ax_default">
+          <img id="u162_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u162_text" class="text ">
+            <p><span>历史记录保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u163" class="ax_default">
+          <img id="u163_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u163_text" class="text ">
+            <p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">存在未完成</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">/</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">未入账充值禁止注销</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u164" class="ax_default">
+          <img id="u164_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u164_text" class="text ">
+            <p><span>闪兑</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u165" class="ax_default">
+          <img id="u165_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u165_text" class="text ">
+            <p><span>兑换订单</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u166" class="ax_default">
+          <img id="u166_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u166_text" class="text ">
+            <p><span>是</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u167" class="ax_default">
+          <img id="u167_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u167_text" class="text ">
+            <p><span>历史记录保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u168" class="ax_default">
+          <img id="u168_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u168_text" class="text ">
+            <p><span>有处理中兑换时禁止注销</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u169" class="ax_default">
+          <img id="u169_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u169_text" class="text ">
+            <p><span>理财</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u170" class="ax_default">
+          <img id="u170_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u170_text" class="text ">
+            <p><span>理财资产、理财订单</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u171" class="ax_default">
+          <img id="u171_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u171_text" class="text ">
+            <p><span>是</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u172" class="ax_default">
+          <img id="u172_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u172_text" class="text ">
+            <p><span>历史记录保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u173" class="ax_default">
+          <img id="u173_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u173_text" class="text ">
+            <p><span>存在理财持仓、待结算收益或处理中订单时禁止注销</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u174" class="ax_default">
+          <img id="u174_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u174_text" class="text ">
+            <p><span>账变</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u175" class="ax_default">
+          <img id="u175_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u175_text" class="text ">
+            <p><span>资金流水</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u176" class="ax_default">
+          <img id="u176_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u176_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u177" class="ax_default">
+          <img id="u177_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u177_text" class="text ">
+            <p><span>保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u178" class="ax_default">
+          <img id="u178_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u178_text" class="text ">
+            <p><span>-</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u179" class="ax_default">
+          <img id="u179_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u179_text" class="text ">
+            <p><span>好友</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u180" class="ax_default">
+          <img id="u180_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u180_text" class="text ">
+            <p><span>好友关系、好友申请</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u181" class="ax_default">
+          <img id="u181_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u181_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u182" class="ax_default">
+          <img id="u182_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u182_text" class="text ">
+            <p><span>解除关系</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u183" class="ax_default">
+          <img id="u183_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u183_text" class="text ">
+            <p><span>对方好友列表不展示</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u184" class="ax_default">
+          <img id="u184_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u184_text" class="text ">
+            <p><span>群聊</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u185" class="ax_default">
+          <img id="u185_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u185_text" class="text ">
+            <p><span>群成员、群主身份</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u186" class="ax_default">
+          <img id="u186_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u186_text" class="text ">
+            <p><span>是</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u187" class="ax_default">
+          <img id="u187_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u187_text" class="text ">
+            <p><span>退出群聊</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u188" class="ax_default">
+          <img id="u188_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u188_text" class="text ">
+            <p><span>群聊必须先转让才能注销</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u189" class="ax_default">
+          <img id="u189_img" class="img " src="images/需求说明_1/u149.png"/>
+          <div id="u189_text" class="text ">
+            <p><span>私聊</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u190" class="ax_default">
+          <img id="u190_img" class="img " src="images/需求说明_1/u150.png"/>
+          <div id="u190_text" class="text ">
+            <p><span>历史消息</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u191" class="ax_default">
+          <img id="u191_img" class="img " src="images/需求说明_1/u151.png"/>
+          <div id="u191_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u192" class="ax_default">
+          <img id="u192_img" class="img " src="images/需求说明_1/u152.png"/>
+          <div id="u192_text" class="text ">
+            <p><span>保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u193" class="ax_default">
+          <img id="u193_img" class="img " src="images/需求说明_1/u153.png"/>
+          <div id="u193_text" class="text ">
+            <p><span>消息列表、会话提示已注销</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u194" class="ax_default">
+          <img id="u194_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u194_text" class="text ">
+            <p><span>个人资料</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u195" class="ax_default">
+          <img id="u195_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u195_text" class="text ">
+            <p><span>头像、昵称等</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u196" class="ax_default">
+          <img id="u196_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u196_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u197" class="ax_default">
+          <img id="u197_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u197_text" class="text ">
+            <p><span>删除</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u198" class="ax_default">
+          <img id="u198_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u198_text" class="text ">
+            <p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">历史场景统一显示</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">“</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">账号已注销</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">”</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u199" class="ax_default">
+          <img id="u199_img" class="img " src="images/需求说明_1/u149.png"/>
+          <div id="u199_text" class="text ">
+            <p><span>手机号/邮箱</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u200" class="ax_default">
+          <img id="u200_img" class="img " src="images/需求说明_1/u150.png"/>
+          <div id="u200_text" class="text ">
+            <p><span>登录账号、联系方式</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u201" class="ax_default">
+          <img id="u201_img" class="img " src="images/需求说明_1/u151.png"/>
+          <div id="u201_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u202" class="ax_default">
+          <img id="u202_img" class="img " src="images/需求说明_1/u152.png"/>
+          <div id="u202_text" class="text ">
+            <p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">删除</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">/</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">解绑</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u203" class="ax_default">
+          <img id="u203_img" class="img " src="images/需求说明_1/u153.png"/>
+          <div id="u203_text" class="text ">
+            <p><span>注销后可以用手机号/邮箱重新注册</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u204" class="ax_default">
+          <img id="u204_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u204_text" class="text ">
+            <p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">用户</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">ID</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u205" class="ax_default">
+          <img id="u205_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u205_text" class="text ">
+            <p><span>用户唯一标识</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u206" class="ax_default">
+          <img id="u206_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u206_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u207" class="ax_default">
+          <img id="u207_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u207_text" class="text ">
+            <p><span>保留内部映射</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u208" class="ax_default">
+          <img id="u208_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u208_text" class="text ">
+            <p><span>用户在APP搜索该ID不返回数据</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u209" class="ax_default">
+          <img id="u209_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u209_text" class="text ">
+            <p><span>靓号</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u210" class="ax_default">
+          <img id="u210_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u210_text" class="text ">
+            <p><span>UID</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u211" class="ax_default">
+          <img id="u211_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u211_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u212" class="ax_default">
+          <img id="u212_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u212_text" class="text ">
+            <p><span>删除</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u213" class="ax_default">
+          <img id="u213_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u213_text" class="text ">
+            <p><span>靓号回收，可用于赠送给其他用户</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u214" class="ax_default">
+          <img id="u214_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u214_text" class="text ">
+            <p><span>KYC认证</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u215" class="ax_default">
+          <img id="u215_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u215_text" class="text ">
+            <p><span>KYC 信息</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u216" class="ax_default">
+          <img id="u216_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u216_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u217" class="ax_default">
+          <img id="u217_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u217_text" class="text ">
+            <p><span>保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u218" class="ax_default">
+          <img id="u218_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u218_text" class="text ">
+            <p><span>-</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u219" class="ax_default">
+          <img id="u219_img" class="img " src="images/需求说明_1/u149.png"/>
+          <div id="u219_text" class="text ">
+            <p><span>收款码/付款码</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u220" class="ax_default">
+          <img id="u220_img" class="img " src="images/需求说明_1/u150.png"/>
+          <div id="u220_text" class="text ">
+            <p><span>用户支付身份/二维码</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u221" class="ax_default">
+          <img id="u221_img" class="img " src="images/需求说明_1/u151.png"/>
+          <div id="u221_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u222" class="ax_default">
+          <img id="u222_img" class="img " src="images/需求说明_1/u152.png"/>
+          <div id="u222_text" class="text ">
+            <p><span>立即失效</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u223" class="ax_default">
+          <img id="u223_img" class="img " src="images/需求说明_1/u153.png"/>
+          <div id="u223_text" class="text ">
+            <p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">已保存</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">/</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">截图的旧二维码不能收付款</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u224" class="ax_default">
+          <img id="u224_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u224_text" class="text ">
+            <p><span>登录密码</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u225" class="ax_default">
+          <img id="u225_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u225_text" class="text ">
+            <p><span>登录凭证</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u226" class="ax_default">
+          <img id="u226_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u226_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u227" class="ax_default">
+          <img id="u227_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u227_text" class="text ">
+            <p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">失效</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">/</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">删除</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u228" class="ax_default">
+          <img id="u228_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u228_text" class="text ">
+            <p><span>注销正式生效后不能再登录</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u229" class="ax_default">
+          <img id="u229_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u229_text" class="text ">
+            <p><span>安全验证</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u230" class="ax_default">
+          <img id="u230_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u230_text" class="text ">
+            <p><span>Google 验证器等</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u231" class="ax_default">
+          <img id="u231_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u231_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u232" class="ax_default">
+          <img id="u232_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u232_text" class="text ">
+            <p><span>解除绑定</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u233" class="ax_default">
+          <img id="u233_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u233_text" class="text ">
+            <p><span>冷静期内保留用于撤销验证</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u234" class="ax_default">
+          <img id="u234_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u234_text" class="text ">
+            <p><span>设备/登录态</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u235" class="ax_default">
+          <img id="u235_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u235_text" class="text ">
+            <p><span>Session、Token、设备授权</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u236" class="ax_default">
+          <img id="u236_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u236_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u237" class="ax_default">
+          <img id="u237_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u237_text" class="text ">
+            <p><span>全部失效</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u238" class="ax_default">
+          <img id="u238_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u238_text" class="text ">
+            <p><span>注销生效时所有设备强制退出</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u239" class="ax_default">
+          <img id="u239_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u239_text" class="text ">
+            <p><span>反馈与投诉</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u240" class="ax_default">
+          <img id="u240_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u240_text" class="text ">
+            <p><span>投诉 SKU、消息投诉</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u241" class="ax_default">
+          <img id="u241_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u241_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u242" class="ax_default">
+          <img id="u242_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u242_text" class="text ">
+            <p><span>建议保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u243" class="ax_default">
+          <img id="u243_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u243_text" class="text ">
+            <p><span>风控、纠纷处理可能需要</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u244" class="ax_default">
+          <img id="u244_img" class="img " src="images/需求说明_1/u244.png"/>
+          <div id="u244_text" class="text ">
+            <p><span>邀请/海报</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u245" class="ax_default">
+          <img id="u245_img" class="img " src="images/需求说明_1/u245.png"/>
+          <div id="u245_text" class="text ">
+            <p><span>邀请关系、推广关系</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u246" class="ax_default">
+          <img id="u246_img" class="img " src="images/需求说明_1/u246.png"/>
+          <div id="u246_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u247" class="ax_default">
+          <img id="u247_img" class="img " src="images/需求说明_1/u247.png"/>
+          <div id="u247_text" class="text ">
+            <p><span>解除上下级</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u248" class="ax_default">
+          <img id="u248_img" class="img " src="images/需求说明_1/u248.png"/>
+          <div id="u248_text" class="text ">
+            <p><span>邀请历史依旧计入统计</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u249" class="ax_default">
+          <img id="u249_img" class="img " src="images/需求说明_1/u159.png"/>
+          <div id="u249_text" class="text ">
+            <p><span>消息通知</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u250" class="ax_default">
+          <img id="u250_img" class="img " src="images/需求说明_1/u160.png"/>
+          <div id="u250_text" class="text ">
+            <p><span>Push Token、通知订阅</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u251" class="ax_default">
+          <img id="u251_img" class="img " src="images/需求说明_1/u161.png"/>
+          <div id="u251_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u252" class="ax_default">
+          <img id="u252_img" class="img " src="images/需求说明_1/u162.png"/>
+          <div id="u252_text" class="text ">
+            <p><span>删除</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u253" class="ax_default">
+          <img id="u253_img" class="img " src="images/需求说明_1/u163.png"/>
+          <div id="u253_text" class="text ">
+            <p><span>注销后不能继续推送</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u254" class="ax_default">
+          <img id="u254_img" class="img " src="images/需求说明_1/u149.png"/>
+          <div id="u254_text" class="text ">
+            <p><span>风控</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u255" class="ax_default">
+          <img id="u255_img" class="img " src="images/需求说明_1/u150.png"/>
+          <div id="u255_text" class="text ">
+            <p><span>验证码记录</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u256" class="ax_default">
+          <img id="u256_img" class="img " src="images/需求说明_1/u151.png"/>
+          <div id="u256_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u257" class="ax_default">
+          <img id="u257_img" class="img " src="images/需求说明_1/u152.png"/>
+          <div id="u257_text" class="text ">
+            <p><span>保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u258" class="ax_default">
+          <img id="u258_img" class="img " src="images/需求说明_1/u153.png"/>
+          <div id="u258_text" class="text ">
+            <p><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">不能因为注销就让黑名单身份</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">“</span><span style="font-family:'PingFangSC-Regular', 'PingFang SC', sans-serif;">洗白</span><span style="font-family:'ArialMT', 'Arial', sans-serif;">”</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u259" class="ax_default">
+          <img id="u259_img" class="img " src="images/需求说明_1/u259.png"/>
+          <div id="u259_text" class="text ">
+            <p><span>日志</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u260" class="ax_default">
+          <img id="u260_img" class="img " src="images/需求说明_1/u260.png"/>
+          <div id="u260_text" class="text ">
+            <p><span>登录、操作、安全日志</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u261" class="ax_default">
+          <img id="u261_img" class="img " src="images/需求说明_1/u261.png"/>
+          <div id="u261_text" class="text ">
+            <p><span>否</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u262" class="ax_default">
+          <img id="u262_img" class="img " src="images/需求说明_1/u262.png"/>
+          <div id="u262_text" class="text ">
+            <p><span>保留</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (单元格) -->
+        <div id="u263" class="ax_default">
+          <img id="u263_img" class="img " src="images/需求说明_1/u263.png"/>
+          <div id="u263_text" class="text ">
+            <p><span>安全审计需要</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="resources/scripts/axure/ios.js"></script>
+  </body>
+</html>

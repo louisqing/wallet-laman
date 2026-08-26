@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="40px" height="50px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter x="186px" y="233px" width="40px" height="50px" filterUnits="userSpaceOnUse" id="filter6">
+      <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetInner" />
+      <feGaussianBlur stdDeviation="2.5" in="shadowOffsetInner" result="shadowGaussian" />
+      <feComposite in2="shadowGaussian" operator="atop" in="SourceAlpha" result="shadowComposite" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.698039215686274 0  " in="shadowComposite" />
+    </filter>
+    <g id="widget7">
+      <path d="M 205 276.036928468354  C 199.2 266.40734059591  190.5 260.629587872444  190.5 251  C 190.5 245.985714285714  193.4 237.5  205 237.5  C 216.6 237.5  219.5 245.985714285714  219.5 251  C 219.5 260.629587872444  210.8 266.40734059591  205 276.036928468354  Z " fill-rule="nonzero" fill="#009dd9" stroke="none" />
+      <path d="M 205 277  C 199 267  190 261  190 251  C 190 245.8  193 237  205 237  C 217 237  220 245.8  220 251  C 220 261  211 267  205 277  Z M 205 275.073856936707  C 210.6 265.81468119182  219 260.259175744887  219 251  C 219 246.171428571429  216.2 238  205 238  C 193.8 238  191 246.171428571429  191 251  C 191 260.259175744887  199.4 265.81468119182  205 275.073856936707  Z " fill-rule="nonzero" fill="#ffffff" stroke="none" />
+    </g>
+  </defs>
+  <g transform="matrix(1 0 0 1 -186 -233 )">
+    <use xlink:href="#widget7" filter="url(#filter6)" />
+    <use xlink:href="#widget7" />
+  </g>
+</svg>
